@@ -1,0 +1,2 @@
+- Add avatar user
+- Send mail confirm user
